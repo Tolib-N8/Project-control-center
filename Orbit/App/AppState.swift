@@ -164,6 +164,7 @@ final class AppState {
 
     func start() {
         Notifier.requestAuthorization()
+        AssistantBridge.shared.start(app: self)
         Task { await refresh() }
         timer?.invalidate()
         timer = Timer.scheduledTimer(withTimeInterval: 15 * 60, repeats: true) { [weak self] _ in

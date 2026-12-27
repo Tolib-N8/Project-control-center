@@ -3,6 +3,11 @@ import SwiftUI
 final class AppDelegate: NSObject, NSApplicationDelegate {
     /// Orbit keeps monitoring from the menu bar when the window is closed.
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { false }
+
+    /// Сокет помощника — убрать; описание остаётся: по pid видно, что Orbit не запущен.
+    func applicationWillTerminate(_ notification: Notification) {
+        AssistantBridge.shared.stop()
+    }
 }
 
 @main

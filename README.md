@@ -82,6 +82,9 @@ Checks every 15 minutes, a morning brief at 9:00, an automatic plan on Sunday ev
 <tr>
 <td valign="top">
 
+### 🤖 Assistant link
+A local AI assistant can ask Orbit about today (the plan, the timer, urgent tasks, the main signals), the signals and tasks of any project, add a task or mark one done — and, after you allow it on its card, start or stop development. While the assistant listens, Orbit's notifications (signals, the morning brief, the week plan) go to it instead of banners. A private Unix socket for this user only, described in `~/Library/Application Support/AssistantLink/`.
+
 ### ✅ Tasks
 A to-do list on every project page: type a task and press Enter. Right-click to mark it urgent, set a due day or pick the folder it's about — Orbit fills the folder in itself when the title names one. The robot button hands a task to Claude Code or Codex in your terminal, and the task shows where the agent is: *starting*, *working*, *to review*. Or describe a goal and let AI break it into steps you review before adding.
 

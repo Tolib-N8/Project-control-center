@@ -19,6 +19,8 @@ enum Notifier {
 
     static func post(title: String, body: String, id: String = UUID().uuidString) {
         guard enabled else { return }
+        // Помощник подписан на новости (Assistant Link) — скажет он, второе уведомление не нужно.
+        if AssistantNews.tell(title, body) { return }
         let content = UNMutableNotificationContent()
         content.title = title
         content.body = body
